@@ -1,0 +1,25 @@
+# LLM — HF Inference API client
+huggingface_hub>=0.23.0
+
+# API server
+fastapi>=0.111.0
+uvicorn>=0.30.0
+
+# Gradio (HF Spaces UI layer)
+gradio>=4.36.0
+
+# STT
+faster-whisper>=1.0.3
+
+# TTS
+kokoro>=0.9.4
+soundfile>=0.12.1
+
+# Audio / numerical
+numpy>=1.26.0
+torch>=2.3.0           # CPU-only is fine for free tier
+torchaudio>=2.3.0
+
+# Database
+motor>=3.4.0
+dnspython>=2.6.1
